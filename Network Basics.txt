@@ -1,0 +1,258 @@
+Microsoft Windows [Version 10.0.26100.4351]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Hp>ipconfig
+
+Windows IP Configuration
+
+
+Ethernet adapter Ethernet:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::707f:dcde:2e92:8d9e%8
+   IPv4 Address. . . . . . . . . . . : 192.168.10.12
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : 192.168.10.1
+
+C:\Users\Hp>cd \
+
+C:\>cd "Program Files (x86)"
+
+C:\Program Files (x86)>cd Nmap
+
+C:\Program Files (x86)\Nmap>dir
+ Volume in drive C has no label.
+ Volume Serial Number is 2286-7767
+
+ Directory of C:\Program Files (x86)\Nmap
+
+04-08-2025  16:25    <DIR>          .
+04-08-2025  16:21    <DIR>          ..
+13-05-2025  01:41            56,784 3rd-party-licenses.txt
+13-05-2025  01:42           209,282 ca-bundle.crt
+13-05-2025  01:41           784,450 CHANGELOG
+13-05-2025  01:55            26,562 COPYING_HIGWIDGETS
+13-05-2025  01:41            15,086 icon1.ico
+13-05-2025  04:32         4,077,944 libcrypto-3.dll
+13-05-2025  04:32           222,072 libssh2.dll
+13-05-2025  04:32           678,264 libssl-3.dll
+13-05-2025  01:41            29,575 LICENSE
+04-08-2025  16:21    <DIR>          licenses
+13-05-2025  04:32           370,040 ncat.exe
+13-05-2025  01:42             1,259 ndiff.bat
+13-05-2025  01:42            54,831 ndiff.py
+13-05-2025  01:55             1,957 NDIFF_README
+13-05-2025  01:41         1,292,939 nmap-mac-prefixes
+13-05-2025  01:41         5,306,593 nmap-os-db
+13-05-2025  01:41             6,845 nmap-protocols
+13-05-2025  01:41            43,716 nmap-rpc
+13-05-2025  01:41         2,574,497 nmap-service-probes
+13-05-2025  01:41           997,292 nmap-services
+13-05-2025  04:32         2,715,000 nmap.exe
+13-05-2025  01:41            31,936 nmap.xsl
+13-05-2025  01:41               192 nmap_performance.reg
+13-05-2025  04:32           354,168 nping.exe
+04-08-2025  16:21    <DIR>          nselib
+13-05-2025  01:41            49,961 nse_main.lua
+13-05-2025  01:41               186 README-WIN32
+04-08-2025  16:21    <DIR>          scripts
+13-05-2025  04:32            92,984 Uninstall.exe
+04-08-2025  16:25    <DIR>          zenmap
+04-08-2025  16:25             2,164 Zenmap.lnk
+13-05-2025  01:55             2,173 ZENMAP_README
+13-05-2025  04:32           110,968 zlibwapi.dll
+              29 File(s)     20,109,720 bytes
+               6 Dir(s)  381,124,943,872 bytes free
+
+C:\Program Files (x86)\Nmap>nmap -T4 -A -v 192.168.10.12
+Starting Nmap 7.97 ( https://nmap.org ) at 2025-08-04 19:20 +0530
+NSE: Loaded 158 scripts for scanning.
+NSE: Script Pre-scanning.
+Initiating NSE at 19:20
+Completed NSE at 19:20, 0.00s elapsed
+Initiating NSE at 19:20
+Completed NSE at 19:20, 0.00s elapsed
+Initiating NSE at 19:20
+Completed NSE at 19:20, 0.00s elapsed
+Initiating Parallel DNS resolution of 1 host. at 19:20
+Completed Parallel DNS resolution of 1 host. at 19:20, 0.51s elapsed
+Initiating SYN Stealth Scan at 19:20
+Scanning 192.168.10.12 [1000 ports]
+Discovered open port 445/tcp on 192.168.10.12
+Discovered open port 135/tcp on 192.168.10.12
+Discovered open port 139/tcp on 192.168.10.12
+Discovered open port 2323/tcp on 192.168.10.12
+Discovered open port 49152/tcp on 192.168.10.12
+Discovered open port 1935/tcp on 192.168.10.12
+Completed SYN Stealth Scan at 19:20, 0.06s elapsed (1000 total ports)
+Initiating Service scan at 19:20
+Scanning 6 services on 192.168.10.12
+Completed Service scan at 19:21, 6.15s elapsed (6 services on 1 host)
+Initiating OS detection (try #1) against 192.168.10.12
+Retrying OS detection (try #2) against 192.168.10.12
+Retrying OS detection (try #3) against 192.168.10.12
+Retrying OS detection (try #4) against 192.168.10.12
+Retrying OS detection (try #5) against 192.168.10.12
+NSE: Script scanning 192.168.10.12.
+Initiating NSE at 19:21
+Completed NSE at 19:21, 14.51s elapsed
+Initiating NSE at 19:21
+Completed NSE at 19:21, 0.09s elapsed
+Initiating NSE at 19:21
+Completed NSE at 19:21, 0.00s elapsed
+Nmap scan report for 192.168.10.12
+Host is up (0.00035s latency).
+Not shown: 994 closed tcp ports (reset)
+PORT      STATE SERVICE       VERSION
+135/tcp   open  msrpc         Microsoft Windows RPC
+139/tcp   open  netbios-ssn   Microsoft Windows netbios-ssn
+445/tcp   open  microsoft-ds?
+1935/tcp  open  tcpwrapped
+2323/tcp  open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+|_http-server-header: Microsoft-HTTPAPI/2.0
+|_http-title: Bad Request
+49152/tcp open  upnp          Portable SDK for UPnP devices 1.4.7 (Windows 6.2.9200 2; UPnP 1.0)
+No exact OS matches for host (If you know what OS is running on it, see https://nmap.org/submit/ ).
+TCP/IP fingerprint:
+OS:SCAN(V=7.97%E=4%D=8/4%OT=135%CT=1%CU=30475%PV=Y%DS=0%DC=L%G=Y%TM=6890BAD
+OS:F%P=i686-pc-windows-windows)SEQ(SP=103%GCD=1%ISR=109%TI=I%CI=I%II=I%SS=S
+OS:%TS=A)SEQ(SP=103%GCD=1%ISR=10B%TI=I%CI=I%II=I%SS=S%TS=A)SEQ(SP=104%GCD=1
+OS:%ISR=109%TI=I%CI=I%II=I%SS=S%TS=A)SEQ(SP=104%GCD=1%ISR=10A%TI=I%CI=I%II=
+OS:I%SS=S%TS=A)SEQ(SP=FF%GCD=1%ISR=108%TI=I%CI=I%II=I%SS=S%TS=A)OPS(O1=MFFD
+OS:7NW8ST11%O2=MFFD7NW8ST11%O3=MFFD7NW8NNT11%O4=MFFD7NW8ST11%O5=MFFD7NW8ST1
+OS:1%O6=MFFD7ST11)WIN(W1=FFFF%W2=FFFF%W3=FFFF%W4=FFFF%W5=FFFF%W6=FFFF)ECN(R
+OS:=Y%DF=Y%T=80%W=FFFF%O=MFFD7NW8NNS%CC=N%Q=)T1(R=Y%DF=Y%T=80%S=O%A=S+%F=AS
+OS:%RD=0%Q=)T2(R=Y%DF=Y%T=80%W=0%S=Z%A=S%F=AR%O=%RD=0%Q=)T3(R=Y%DF=Y%T=80%W
+OS:=0%S=Z%A=O%F=AR%O=%RD=0%Q=)T4(R=Y%DF=Y%T=80%W=0%S=A%A=O%F=R%O=%RD=0%Q=)T
+OS:5(R=Y%DF=Y%T=80%W=0%S=Z%A=S+%F=AR%O=%RD=0%Q=)T6(R=Y%DF=Y%T=80%W=0%S=A%A=
+OS:O%F=R%O=%RD=0%Q=)T7(R=Y%DF=Y%T=80%W=0%S=Z%A=S+%F=AR%O=%RD=0%Q=)U1(R=Y%DF
+OS:=N%T=80%IPL=164%UN=0%RIPL=G%RID=G%RIPCK=Z%RUCK=G%RUD=G)IE(R=Y%DFI=N%T=80
+OS:%CD=Z)
+
+Uptime guess: 0.006 days (since Mon Aug  4 19:13:26 2025)
+Network Distance: 0 hops
+TCP Sequence Prediction: Difficulty=259 (Good luck!)
+IP ID Sequence Generation: Incremental
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Host script results:
+| smb2-time:
+|   date: 2025-08-04T13:51:16
+|_  start_date: N/A
+| smb2-security-mode:
+|   3.1.1:
+|_    Message signing enabled but not required
+
+NSE: Script Post-scanning.
+Initiating NSE at 19:21
+Completed NSE at 19:21, 0.00s elapsed
+Initiating NSE at 19:21
+Completed NSE at 19:21, 0.00s elapsed
+Initiating NSE at 19:21
+Completed NSE at 19:21, 0.00s elapsed
+Read data files from: C:\Program Files (x86)\Nmap
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 35.42 seconds
+           Raw packets sent: 1080 (51.090KB) | Rcvd: 2206 (99.674KB)
+
+C:\Program Files (x86)\Nmap>bash
+'bash' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Program Files (x86)\Nmap>Nmap -sS 192.168.10.12
+Starting Nmap 7.97 ( https://nmap.org ) at 2025-08-04 19:38 +0530
+Nmap scan report for 192.168.10.12
+Host is up (0.0012s latency).
+Not shown: 994 closed tcp ports (reset)
+PORT      STATE SERVICE
+135/tcp   open  msrpc
+139/tcp   open  netbios-ssn
+445/tcp   open  microsoft-ds
+1935/tcp  open  rtmp
+2323/tcp  open  3d-nfsd
+49152/tcp open  unknown
+
+Nmap done: 1 IP address (1 host up) scanned in 0.84 seconds
+
+C:\Program Files (x86)\Nmap>bash
+'bash' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Program Files (x86)\Nmap>Nmap 192.168.10.12/24
+Starting Nmap 7.97 ( https://nmap.org ) at 2025-08-04 20:03 +0530
+Stats: 0:00:25 elapsed; 0 hosts completed (0 up), 255 undergoing ARP Ping Scan
+Parallel DNS resolution of 255 hosts. Timing: About 24.31% done; ETC: 20:04 (0:01:08 remaining)
+Nmap scan report for 192.168.10.1
+Host is up (0.0044s latency).
+Not shown: 994 closed tcp ports (reset)
+PORT    STATE SERVICE
+21/tcp  open  ftp
+22/tcp  open  ssh
+23/tcp  open  telnet
+53/tcp  open  domain
+80/tcp  open  http
+443/tcp open  https
+MAC Address: B4:F9:49:81:72:BC (optilink networks pvt)
+
+Nmap scan report for 192.168.10.12
+Host is up (0.00019s latency).
+Not shown: 994 closed tcp ports (reset)
+PORT      STATE SERVICE
+135/tcp   open  msrpc
+139/tcp   open  netbios-ssn
+445/tcp   open  microsoft-ds
+1935/tcp  open  rtmp
+2323/tcp  open  3d-nfsd
+49152/tcp open  unknown
+
+Nmap done: 256 IP addresses (2 hosts up) scanned in 30.85 seconds
+
+C:\Program Files (x86)\Nmap>Nmap 192.168.10.12
+Starting Nmap 7.97 ( https://nmap.org ) at 2025-08-04 20:07 +0530
+Nmap scan report for 192.168.10.12
+Host is up (0.00034s latency).
+Not shown: 994 closed tcp ports (reset)
+PORT      STATE SERVICE
+135/tcp   open  msrpc
+139/tcp   open  netbios-ssn
+445/tcp   open  microsoft-ds
+1935/tcp  open  rtmp
+2323/tcp  open  3d-nfsd
+49152/tcp open  unknown
+
+Nmap done: 1 IP address (1 host up) scanned in 0.78 seconds
+
+C:\Program Files (x86)\Nmap>
+C:\Program Files (x86)\Nmap>Nmap --open <192.168.10.12>
+The syntax of the command is incorrect.
+C:\Program Files (x86)\Nmap>>Nmap - -open <192.168.10.12>
+The syntax of the command is incorrect.
+C:\Program Files (x86)\Nmap>nmap -sS --open -p 1-1000 192.168.10.12
+Starting Nmap 7.97 ( https://nmap.org ) at 2025-08-04 20:13 +0530
+Nmap scan report for 192.168.10.12
+Host is up (0.00038s latency).
+Not shown: 996 closed tcp ports (reset), 1 filtered tcp port (no-response)
+Some closed ports may be reported as filtered due to --defeat-rst-ratelimit
+PORT    STATE SERVICE
+135/tcp open  msrpc
+139/tcp open  netbios-ssn
+445/tcp open  microsoft-ds
+
+Nmap done: 1 IP address (1 host up) scanned in 2.03 seconds
+
+C:\Program Files (x86)\Nmap>
